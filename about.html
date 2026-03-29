@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Aura</title>
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body class="bg-white text-zinc-900 transition-colors duration-500 min-h-screen flex flex-col">
+
+    <!-- Navigation Header -->
+    <header class="fixed w-full top-0 z-50 glass border-b border-gray-200 transition-colors">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+            <!-- Logo -->
+            <div class="flex-shrink-0 flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-zinc-900 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-zinc-800/30">
+                    A
+                </div>
+                <a href="index.html" class="font-bold text-2xl tracking-tight">Aura.</a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="index.html" class="text-zinc-500 hover:text-zinc-900 transition">Home</a>
+                <a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Shop</a>
+                <a href="collections.html" class="text-zinc-500 hover:text-zinc-900 transition">Collections</a>
+                <a href="about.html" class="text-zinc-900 hover:text-zinc-900 transition">About</a>
+            </div>
+
+            <!-- Interactive Icons -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="login.html" class="text-zinc-500 hover:text-zinc-900 transition p-2 rounded-full hover:bg-slate-100">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                </a>
+                <a href="cart.html" class="relative text-zinc-500 hover:text-zinc-900 transition p-2 rounded-full hover:bg-slate-100">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform translate-x-1/4 -translate-y-1/4 bg-rose-500 rounded-full">3</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex items-center space-x-4">
+                <button data-mobile-toggle class="text-zinc-500 p-2 focus:outline-none">
+                    <svg class="mobile-icon-open w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    <svg class="mobile-icon-close w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow pt-20">
+        <!-- Hero Section -->
+        <section class="py-24 bg-zinc-50 border-b border-zinc-100">
+            <div class="container mx-auto px-4 text-center">
+                <span class="text-sm font-bold tracking-widest text-zinc-400 uppercase mb-4 block">Our Story</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8">
+                    Crafting Elegance for the <br>
+                    <span class="text-zinc-400">Modern Lifestyle.</span>
+                </h1>
+                <p class="text-xl text-zinc-500 max-w-3xl mx-auto leading-relaxed">
+                    Aura was born from a simple idea: that everyday objects should be as beautiful as they are functional. We believe in the power of minimalist design and uncompromising quality.
+                </p>
+            </div>
+        </section>
+
+        <!-- Our Philosophy -->
+        <section class="py-24 overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center gap-16">
+                    <div class="w-full md:w-1/2">
+                        <div class="relative">
+                            <div class="absolute -top-10 -left-10 w-40 h-40 bg-zinc-100 rounded-full -z-10 blur-2xl"></div>
+                            <img src="https://images.unsplash.com/photo-1541819611681-42e85ab5696d?auto=format&fit=crop&q=80&w=1000" alt="Design Philosophy" class="rounded-3xl shadow-2xl relative z-10 hover:scale-[1.02] transition-transform duration-700">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h2 class="text-4xl font-bold mb-6 tracking-tight">The Aura Philosophy</h2>
+                        <div class="space-y-6 text-lg text-zinc-500 leading-relaxed">
+                            <p>
+                                We don't just sell products; we curate experiences. Every item in our collection undergoes rigorous testing and refinement to ensure it meets our exacting standards for durability, aesthetics, and user experience.
+                            </p>
+                            <p>
+                                Our design language is rooted in "Essentialism"—the pursuit of the highest quality through the removal of anything unnecessary. This results in products that aren't just trendy today, but timeless for years to come.
+                            </p>
+                            <div class="flex items-center gap-4 pt-4">
+                                <div class="w-12 h-12 rounded-full bg-zinc-900 flex items-center justify-center text-white">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                </div>
+                                <span class="font-bold text-zinc-900">100% Sustainable Materials</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-full bg-zinc-900 flex items-center justify-center text-white">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                </div>
+                                <span class="font-bold text-zinc-900">Ethical Manufacturing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Grid -->
+        <section class="py-24 bg-zinc-900 text-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">Our Core Values</h2>
+                    <p class="text-zinc-400">The principles that guide everything we do.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="text-center p-8 border border-zinc-800 rounded-3xl hover:bg-zinc-800 transition-colors">
+                        <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Integrity</h3>
+                        <p class="text-zinc-400">Transparency is at the heart of our operations. We share our sourcing and pricing openly with our community.</p>
+                    </div>
+                    <div class="text-center p-8 border border-zinc-800 rounded-3xl hover:bg-zinc-800 transition-colors">
+                        <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Sustainability</h3>
+                        <p class="text-zinc-400">We prioritize long-term ecological balance over short-term profits. Our packaging is 100% plastic-free.</p>
+                    </div>
+                    <div class="text-center p-8 border border-zinc-800 rounded-3xl hover:bg-zinc-800 transition-colors">
+                        <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Innovation</h3>
+                        <p class="text-zinc-400">Always pushing boundaries. We leverage cutting-edge manufacturing techniques to improve product performance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section (From Index) -->
+        <section class="py-20 bg-zinc-50 relative overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <h2 class="text-4xl font-bold mb-4 text-zinc-900">Stay Informed</h2>
+                <p class="text-zinc-500 mb-10 max-w-xl mx-auto text-lg">Join our community to receive updates on new arrivals and sustainable living tips.</p>
+                <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+                    <input type="email" placeholder="Enter your email" required 
+                           class="flex-grow px-6 py-4 rounded-full bg-white border border-zinc-200 text-zinc-900 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-900 transition-all">
+                    <button type="submit" class="px-8 py-4 rounded-full bg-zinc-900 text-white font-bold hover:bg-black transition-colors shadow-lg hover:shadow-xl">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-16 pb-8 border-t border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 rounded-lg bg-zinc-900 flex items-center justify-center text-white font-bold text-xl">
+                            A
+                        </div>
+                        <span class="font-bold text-2xl tracking-tight">Aura.</span>
+                    </div>
+                    <p class="text-zinc-500 mb-6">Redefining modern e-commerce with elegance, quality, and unmatched digital experience.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Shop</h4>
+                    <ul class="space-y-4">
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Men's Collection</a></li>
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Women's Collection</a></li>
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Accessories</a></li>
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Sale</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Company</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="text-zinc-500 hover:text-zinc-900 transition">About Us</a></li>
+                        <li><a href="careers.html" class="text-zinc-500 hover:text-zinc-900 transition">Careers</a></li>
+                        <li><a href="store.html" class="text-zinc-500 hover:text-zinc-900 transition">Store Locator</a></li>
+                        <li><a href="contact.html" class="text-zinc-500 hover:text-zinc-900 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-6">Support</h4>
+                    <ul class="space-y-4">
+                        <li><a href="faq.html" class="text-zinc-500 hover:text-zinc-900 transition">FAQ</a></li>
+                        <li><a href="#" class="text-zinc-500 hover:text-zinc-900 transition">Shipping & Returns</a></li>
+                        <li><a href="terms.html" class="text-zinc-500 hover:text-zinc-900 transition">Terms of Service</a></li>
+                        <li><a href="privacy.html" class="text-zinc-500 hover:text-zinc-900 transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-zinc-500 text-sm">© 2026 Aura E-commerce. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="text-zinc-400 hover:text-zinc-900 transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                    </a>
+                    <a href="#" class="text-zinc-400 hover:text-zinc-900 transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

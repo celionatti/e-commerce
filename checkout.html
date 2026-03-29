@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Aura</title>
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body class="bg-white text-zinc-900 transition-colors duration-500 min-h-screen flex flex-col">
+
+    <!-- Subtle Header -->
+    <header class="fixed w-full top-0 z-50 glass border-b border-gray-200 transition-colors">
+        <div class="container mx-auto px-4 flex items-center justify-between h-20">
+            <!-- Logo -->
+            <div class="flex-shrink-0 flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-zinc-900 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-zinc-800/30">
+                    A
+                </div>
+                <a href="index.html" class="font-bold text-2xl tracking-tight">Aura.</a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="index.html" class="text-zinc-500 hover:text-zinc-900 transition">Home</a>
+                <a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Shop</a>
+                <a href="about.html" class="text-zinc-500 hover:text-zinc-900 transition">About</a>
+            </div>
+
+            <!-- Interactive Icons -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="cart.html" class="relative text-zinc-500 hover:text-zinc-900 transition p-2 rounded-full hover:bg-slate-100">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform translate-x-1/4 -translate-y-1/4 bg-rose-500 rounded-full">3</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-28 pb-20">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <a href="cart.html" class="inline-flex items-center text-sm text-zinc-500 hover:text-zinc-900 mb-6 font-medium">
+                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                Back to Cart
+            </a>
+
+            <div class="flex flex-col lg:flex-row gap-12">
+                <!-- Checkout Form -->
+                <div class="w-full lg:w-2/3 space-y-8 animate-fade-in-up">
+                    
+                    <!-- Contact Info -->
+                    <section class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="flex justify-between items-center mb-6">
+                            <h2 class="text-xl font-bold">Contact Information</h2>
+                            <p class="text-sm text-zinc-500 text-right">Already have an account? <a href="login.html" class="text-zinc-900 font-medium">Log in</a></p>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Email address</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800 transition-shadow">
+                        </div>
+                    </section>
+
+                    <!-- Shipping Address -->
+                    <section class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                        <h2 class="text-xl font-bold mb-6">Shipping Address</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">First name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Last name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Address line</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800 mb-3" placeholder="Street address or P.O. Box">
+                                <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800" placeholder="Apt, suite, unit (optional)">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">City</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">State</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">ZIP</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800">
+                                </div>
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Country</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800">
+                                    <option>United States</option>
+                                    <option>Canada</option>
+                                    <option>United Kingdom</option>
+                                    <option>Australia</option>
+                                </select>
+                            </div>
+                            <div class="sm:col-span-2 mt-2">
+                                <label class="flex items-center space-x-3 cursor-pointer">
+                                    <input type="checkbox" id="sameAsShipping" checked class="w-5 h-5 rounded text-zinc-900 accent-zinc-900">
+                                    <span class="text-zinc-600">Billing address is same as shipping</span>
+                                </label>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Payment -->
+                    <section class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                        <h2 class="text-xl font-bold mb-6">Payment</h2>
+                        <div class="space-y-4">
+                            <!-- Options -->
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <label id="label-card" class="flex-1 border border-zinc-900 bg-zinc-100/50 rounded-xl p-4 flex items-center cursor-pointer transition-colors">
+                                    <input type="radio" value="card" id="radio-card" name="payment" checked class="w-4 h-4 text-zinc-900 accent-zinc-900">
+                                    <span class="ml-3 font-medium flex items-center gap-2">
+                                        <svg class="w-6 h-6 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                                        Credit Card
+                                    </span>
+                                </label>
+                                <label id="label-paypal" class="flex-1 border border-slate-200 hover:bg-slate-50 rounded-xl p-4 flex items-center cursor-pointer transition-colors">
+                                    <input type="radio" value="paypal" id="radio-paypal" name="payment" class="w-4 h-4 text-zinc-900 accent-zinc-900">
+                                    <span class="ml-3 font-medium flex items-center gap-2">
+                                        PayPal
+                                    </span>
+                                </label>
+                            </div>
+
+                            <!-- Card Form -->
+                            <div id="form-card" class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6 animate-fade-in-up">
+                                <div class="sm:col-span-2">
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Card number</label>
+                                    <div class="relative">
+                                        <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800 pl-12" placeholder="0000 0000 0000 0000">
+                                        <svg class="w-6 h-6 absolute left-3 top-3 text-zinc-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                                    </div>
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Name on card</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Expiration date (MM/YY)</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800" placeholder="MM/YY">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">CVC</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-zinc-800" placeholder="123">
+                                </div>
+                            </div>
+                            
+                            <div id="form-paypal" class="hidden p-6 text-center border border-slate-200 rounded-xl bg-slate-50 animate-fade-in-up text-zinc-500">
+                                You will be redirected to PayPal to complete your purchase securely.
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Order Summary Sidebar -->
+                <aside class="w-full lg:w-1/3">
+                    <div class="bg-zinc-100 border border-zinc-200 rounded-2xl p-6 sticky top-28 shadow-md">
+                        <h2 class="text-xl font-bold mb-6">Your Order</h2>
+                        
+                        <!-- Mini Cart Items -->
+                        <ul class="divide-y divide-slate-200 mb-6">
+                            <li class="py-4 flex gap-4">
+                                <div class="w-16 h-16 rounded bg-slate-100 flex-shrink-0 relative">
+                                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&q=80&w=100" class="w-full h-full object-cover rounded">
+                                    <span class="absolute -top-2 -right-2 bg-slate-500 text-white w-5 h-5 flex items-center justify-center rounded-full text-xs font-bold ring-2 ring-white">1</span>
+                                </div>
+                                <div class="flex-grow flex flex-col justify-center">
+                                    <div class="flex justify-between">
+                                        <h4 class="font-medium text-sm">Classic White Tee</h4>
+                                        <span class="font-medium text-sm">$29.00</span>
+                                    </div>
+                                    <p class="text-xs text-zinc-500">Size: M</p>
+                                </div>
+                            </li>
+                            <li class="py-4 flex gap-4">
+                                <div class="w-16 h-16 rounded bg-slate-100 flex-shrink-0 relative">
+                                    <img src="https://images.unsplash.com/photo-1542280756-74b2f55e73e1?auto=format&fit=crop&q=80&w=100" class="w-full h-full object-cover rounded">
+                                    <span class="absolute -top-2 -right-2 bg-slate-500 text-white w-5 h-5 flex items-center justify-center rounded-full text-xs font-bold ring-2 ring-white">1</span>
+                                </div>
+                                <div class="flex-grow flex flex-col justify-center">
+                                    <div class="flex justify-between">
+                                        <h4 class="font-medium text-sm">Urban Puffer Jacket</h4>
+                                        <span class="font-medium text-sm">$120.00</span>
+                                    </div>
+                                    <p class="text-xs text-zinc-500">Size: L</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <!-- Totals -->
+                        <div class="space-y-3 text-sm mb-6 pb-6 border-b border-slate-200">
+                            <div class="flex justify-between text-zinc-600">
+                                <span>Subtotal</span>
+                                <span class="font-medium text-slate-900">$149.00</span>
+                            </div>
+                            <div class="flex justify-between text-zinc-600">
+                                <span>Shipping</span>
+                                <span class="font-medium text-slate-900">$15.00</span>
+                            </div>
+                            <div class="flex justify-between text-zinc-600">
+                                <span>Taxes</span>
+                                <span class="font-medium text-slate-900">$11.92</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center mb-8">
+                            <span class="font-bold text-lg">Total</span>
+                            <span class="font-bold text-2xl text-zinc-900">$175.92</span>
+                        </div>
+
+                        <button class="w-full py-4 bg-slate-900 text-white rounded-xl font-bold hover:bg-slate-800 transition shadow-lg hover:shadow-zinc-800/30">
+                            Place Order
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-16 pb-8 border-t border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 rounded-lg bg-zinc-900 flex items-center justify-center text-white font-bold text-xl">
+                            A
+                        </div>
+                        <span class="font-bold text-2xl tracking-tight">Aura.</span>
+                    </div>
+                    <p class="text-zinc-500 mb-6">Redefining modern e-commerce with elegance, quality, and unmatched digital experience.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Shop</h4>
+                    <ul class="space-y-4">
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Men's Collection</a></li>
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Women's Collection</a></li>
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Accessories</a></li>
+                        <li><a href="shop.html" class="text-zinc-500 hover:text-zinc-900 transition">Sale</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Company</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="text-zinc-500 hover:text-zinc-900 transition">About Us</a></li>
+                        <li><a href="careers.html" class="text-zinc-500 hover:text-zinc-900 transition">Careers</a></li>
+                        <li><a href="store.html" class="text-zinc-500 hover:text-zinc-900 transition">Store Locator</a></li>
+                        <li><a href="contact.html" class="text-zinc-500 hover:text-zinc-900 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-6">Support</h4>
+                    <ul class="space-y-4">
+                        <li><a href="faq.html" class="text-zinc-500 hover:text-zinc-900 transition">FAQ</a></li>
+                        <li><a href="#" class="text-zinc-500 hover:text-zinc-900 transition">Shipping & Returns</a></li>
+                        <li><a href="terms.html" class="text-zinc-500 hover:text-zinc-900 transition">Terms of Service</a></li>
+                        <li><a href="privacy.html" class="text-zinc-500 hover:text-zinc-900 transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-zinc-500 text-sm">© 2026 Aura E-commerce. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="text-zinc-400 hover:text-zinc-900 transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                    </a>
+                    <a href="#" class="text-zinc-400 hover:text-zinc-900 transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
